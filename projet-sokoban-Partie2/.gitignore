@@ -1,0 +1,29 @@
+# Build output
+bin/
+obj/
+main
+main.o
+grid.o
+player.o
+sdl2.o
+
+# SDL2 source (install via system package manager)
+SDL2/
+
+# SDL2 local install
+install_dir/
+
+# Doxygen output
+doc/
+
+# Archives
+*.tar.gz
+*.zip
+
+# macOS metadata
+.DS_Store
+
+# Editor
+*.swp
+*~
+.vscode/
